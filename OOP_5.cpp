@@ -42,7 +42,7 @@ public:
     }
     void withdraw(double amount)
     {
-        if (amount > 0 || amount == balance)
+        if (amount > 0 && amount == balance)
         {
             balance -= amount;
             last_withdraw = amount;
